@@ -10,3 +10,6 @@ spring:
     image:
       options:
         model: qwen-image-edit-plus # 设置默认的文生图模型
+    speech:
+      options:
+        model: qwen3-tts-flash-realtime # 设置默认的语音合成模型
