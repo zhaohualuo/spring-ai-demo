@@ -6,7 +6,7 @@ spring:
       api-key: ${AI_DASHSCOPE_API_KEY:}
     chat:
       options:
-        model: qwen-plus # 设置默认的对话模型
+        model: qwen3-max # 设置默认的对话模型
     image:
       options:
         model: qwen-image-edit-plus # 设置默认的文生图模型
